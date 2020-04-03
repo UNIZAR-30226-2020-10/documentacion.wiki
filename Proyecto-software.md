@@ -14,10 +14,10 @@ Frontend Web:
 * Germán Garcés Latre: aplicación Web
 
 **Roles:**
-Director de Proyecto: Alberto Calvo
-Líder Backend: Saúl Flores
-Líder Frontend Android: Luis García
-Líder Frontend Web: Álvaro García
+* Director de Proyecto: Alberto Calvo
+* Líder Backend: Saúl Flores
+* Líder Frontend Android: Luis García
+* Líder Frontend Web: Álvaro García
 
 
 
