@@ -9,6 +9,7 @@ Frontend Android:
 * Luis García Garcés: aplicación  Android
 * Alejandro Facorro Loscos: aplicación  Android
 * Óscar Baselga Lahoz: aplicación Android
+
 Frontend Web:
 * Álvaro García Díaz: aplicación Web
 * Germán Garcés Latre: aplicación Web
