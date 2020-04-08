@@ -85,7 +85,6 @@
 [ {“ID”:, “Nombre” : x, Descripción”: , ”Imagen”: }, Id2{}, …]
 
 **Filtrar categorias**
-
 `/filter_category`
 * Entrada:
     * [ “Rock”, “Pop”, etc ]: lista de categorías a filtrar
