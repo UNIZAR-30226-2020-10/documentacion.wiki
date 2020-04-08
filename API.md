@@ -1,0 +1,140 @@
+**URL**: https://psoftware.herokuapp.com/  
+
+**listar_canciones**
+`/list`
+* Entrada:  None
+* Salida:  
+    * [ {“ID”:, “Nombre” : x, “Artistas”:[], ”Album”: ,”URL”:, “Imagen” }, Id2{}, …]  
+    * “Error”
+
+**listar_listas**  
+`/list_lists`
+* Entrada: None
+* Salida:
+    * [ {“ID”:, “Nombre” : x, Descripción”: , ”Imagen”: }, Id2{}, …]
+    * “Error”
+
+**listar datos de una lista**  
+`/list_data`
+* Entrada:
+    * `list` : id de la lista 
+* Salida:
+    * {“ID”:, “Nombre” : x, Descripción”: ,  “Canciones”: [(listar_canciones)],”Imagen”: }
+    * “Error”
+
+**crear lista de reproducción**  
+`/create_list`
+* Entrada:*
+    * `list`: nombre de la lista
+    * `desc`: descripción
+* Salida:
+    * “Success”
+    * “Error”
+
+**Eliminar lista de reproducción**  
+`/delete_list`
+* Entrada:*
+    * `list`: id de la lista
+* Salida:
+    * “Error”
+    * “Success”
+
+**Añadir canción a lista de reproducción**  
+`/add_to_list`
+* Entrada:*
+    * `cancion`: id de la canción
+    * `list` : id de la lista
+* Salida:
+    * “Error_lista” : error al encontrar la lista
+    * “Error_cancion”: error al encontrar la canción
+    * “Error” : error al hacer el commit
+    * “Success”
+
+
+**Eliminar canción de lista de reproducción **
+`/delete_from_list`
+* Entrada:*
+    * `cancion`: id de la canción
+    * `list` : id de la lista
+* Salida:
+    * “Error_lista” : error al encontrar la lista
+    * “Error_cancion”: error al encontrar la canción
+    * “Error” : error al hacer el commit
+    * “Success”
+
+**Buscar**  
+`/search`
+* Entrada:
+    * `Nombre`: nombre o parte del nombre de lo que sea
+* Salida:
+    * [ {“ID”:, “Nombre” : x, “Artistas”:[], ”Album”: ,”URL”:, “Imagen” }, Id2{}, …]
+
+**Buscar_en_lista** 
+`/search_in_list`
+* Entrada:
+    * `Nombre` : nombre o parte del nombre de lo que sea
+    * `Lista` : id de la lista(Numero)
+* Salida:
+    * [ {“ID”:, “Nombre” : x, “Artistas”:[], ”Album”: ,”URL”:, “Imagen” }, Id2{}, …]
+
+**Buscar_lista**  
+`/search_list`
+* Entrada:
+    * `Lista` : nombre o parte del nombre de la lista
+* Salida:
+[ {“ID”:, “Nombre” : x, Descripción”: , ”Imagen”: }, Id2{}, …]
+
+**Filtrar categorias**
+
+`/filter_category`
+* Entrada:
+    * [ “Rock”, “Pop”, etc ]: lista de categorías a filtrar
+* Salida:
+    * [ {“ID”:, “Nombre” : x, “Artistas”:[], ”Album”: ,”URL”:, “Imagen” }, Id2{}, …]
+
+**Filtrar categorias en lista**  
+`/filter_category_in_list`
+* Entrada:  
+    * [ “Rock”, “Pop”, etc ]: lista de categorías a filtrar
+    * `Lista`: id de  la lista donde filtrar
+* Salida:
+    * [ {“ID”:, “Nombre” : x, “Artistas”:[], ”Album”: ,”URL”:, “Imagen” }, Id2{}, …]
+
+**Registro**  
+`/register`
+* Entrada:
+    * `email`
+    * `nombre`
+    * `password` : pasármela cifrada
+    * `fecha`: fecha nacimiento
+    * `pais`
+* Salida:
+    * “Error”: error de la base de datos
+    * “Clave duplicada”: ya está registrado
+    * “Fecha incorrecta”: formato de fecha no válido
+    * “Success” : todo bien, todo correcto y yo que me alegro
+
+**Eliminar Usuarios**  
+`/delete_user`
+* Entrada:
+    * `email`
+    * `password` : pasármela cifrada
+* Salida:
+    * Error: error de la base de datos
+    * "No user”: usuario incorrecto, no existe
+    * “Contraseña Incorrecta”: no coinciden las contraseñas
+    * “Success” : todo bien, todo correcto y yo que me alegro
+
+**Inicio Sesión**  
+`/sign_in`
+* Entrada:
+    * `email`
+    * `password` : pasármela cifrada
+* Salida:
+    * “Error”: error de la base de datos
+    * “No user”: usuario incorrecto, no existe
+    * “Contraseña Incorrecta”: no coinciden las contraseñas
+    * “Success” : todo bien, todo correcto y yo que me alegro
+
+
+*Sujetos a cambio al añadir funcionalidades
