@@ -135,5 +135,15 @@
     * “Contraseña Incorrecta”: no coinciden las contraseñas
     * “Success” : todo bien, todo correcto y yo que me alegro
 
+**Reordenar Listas**
+`/reorder`
+* Entrada:
+    * `list`: id de la lista a modificar
+    * `before`: posición inicial de la cancion a mover
+    * `after`: posición final de la cancion a mover
+* Salida:
+    * "Error": error en la base de datos
+    * "Success" : todo bien
+
 
 *Sujetos a cambio al añadir funcionalidades
