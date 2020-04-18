@@ -20,6 +20,7 @@
     * `list` : id de la lista 
 * Salida:
     * {“ID”:, “Nombre” : x, Descripción”: ,  “Canciones”: [(listar_canciones)],”Imagen”: }
+    * "No existe la lista"
     * “Error”
 
 **crear lista de reproducción**  
@@ -46,7 +47,9 @@
     * `list` : id de la lista
 * Salida:
     * “Error_lista” : error al encontrar la lista
+    * "No existe la lista"
     * “Error_cancion”: error al encontrar la canción
+    * "No existe la cancion"
     * “Error” : error al hacer el commit
     * “Success”
 
@@ -58,7 +61,9 @@
     * `list` : id de la lista
 * Salida:
     * “Error_lista” : error al encontrar la lista
+    * "No existe la lista"
     * “Error_cancion”: error al encontrar la canción
+    * "No existe la cancion"
     * “Error” : error al hacer el commit
     * “Success”
 
@@ -76,6 +81,8 @@
     * `Lista` : id de la lista(Numero)
 * Salida:
     * [ {“ID”:, “Nombre” : x, “Artistas”:[], ”Album”: ,”URL”:, “Imagen” }, Id2{}, …]
+    * "No existe la lista"
+    * "Error"
 
 **Buscar_lista**  
 `/search_list`
@@ -98,6 +105,8 @@
     * `Lista`: id de  la lista donde filtrar
 * Salida:
     * [ {“ID”:, “Nombre” : x, “Artistas”:[], ”Album”: ,”URL”:, “Imagen” }, Id2{}, …]
+    * "No existe la lista"
+    * "Error"
 
 **Registro**  
 `/register`
