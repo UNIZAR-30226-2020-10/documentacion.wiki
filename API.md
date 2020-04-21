@@ -17,7 +17,7 @@
 **listar datos de una lista**  
 `/list_data`
 * Entrada:
-    * `list` : id de la lista 
+    * `lista` : id de la lista 
 * Salida:
     * {“ID”:, “Nombre” : x, Descripción”: ,  “Canciones”: [(listar_canciones)],”Imagen”: }
     * "No existe la lista"
@@ -26,7 +26,7 @@
 **crear lista de reproducción**  
 `/create_list`
 * Entrada:*
-    * `list`: nombre de la lista
+    * `lista`: nombre de la lista
     * `desc`: descripción
 * Salida:
     * “Success”
@@ -35,7 +35,7 @@
 **Eliminar lista de reproducción**  
 `/delete_list`
 * Entrada:*
-    * `list`: id de la lista
+    * `lista`: id de la lista
 * Salida:
     * “Error”
     * “Success”
@@ -44,7 +44,7 @@
 `/add_to_list`
 * Entrada:*
     * `cancion`: id de la canción
-    * `list` : id de la lista
+    * `lista` : id de la lista
 * Salida:
     * “Error_lista” : error al encontrar la lista
     * "No existe la lista"
@@ -58,7 +58,7 @@
 `/delete_from_list`
 * Entrada:*
     * `cancion`: id de la canción
-    * `list` : id de la lista
+    * `lista` : id de la lista
 * Salida:
     * “Error_lista” : error al encontrar la lista
     * "No existe la lista"
@@ -70,15 +70,15 @@
 **Buscar**  
 `/search`
 * Entrada:
-    * `Nombre`: nombre o parte del nombre de lo que sea
+    * `nombre`: nombre o parte del nombre de lo que sea
 * Salida:
     * [ {“ID”:, “Nombre” : x, “Artistas”:[], ”Album”: ,”URL”:, “Imagen” }, Id2{}, …]
 
 **Buscar_en_lista** 
 `/search_in_list`
 * Entrada:
-    * `Nombre` : nombre o parte del nombre de lo que sea
-    * `Lista` : id de la lista(Numero)
+    * `nombre` : nombre o parte del nombre de lo que sea
+    * `lista` : id de la lista(Numero)
 * Salida:
     * [ {“ID”:, “Nombre” : x, “Artistas”:[], ”Album”: ,”URL”:, “Imagen” }, Id2{}, …]
     * "No existe la lista"
@@ -87,7 +87,7 @@
 **Buscar_lista**  
 `/search_list`
 * Entrada:
-    * `Lista` : nombre o parte del nombre de la lista
+    * `lista` : nombre o parte del nombre de la lista
 * Salida:
 [ {“ID”:, “Nombre” : x, Descripción”: , ”Imagen”: }, Id2{}, …]
 
@@ -101,8 +101,8 @@
 **Filtrar categorias en lista**  
 `/filter_category_in_list`
 * Entrada:  
-    * [ “Rock”, “Pop”, etc ]: lista de categorías a filtrar
-    * `Lista`: id de  la lista donde filtrar
+    * `categorias` : [ “Rock”, “Pop”, etc ]: lista de categorías a filtrar
+    * `lista`: id de  la lista donde filtrar
 * Salida:
     * [ {“ID”:, “Nombre” : x, “Artistas”:[], ”Album”: ,”URL”:, “Imagen” }, Id2{}, …]
     * "No existe la lista"
@@ -147,7 +147,7 @@
 **Reordenar Listas**
 `/reorder`
 * Entrada:
-    * `list`: id de la lista a modificar
+    * `lista`: id de la lista a modificar
     * `before`: posición inicial de la cancion a mover
     * `after`: posición final de la cancion a mover
 * Salida:
