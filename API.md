@@ -28,6 +28,7 @@
 * Entrada:*
     * `lista`: nombre de la lista
     * `desc`: descripción
+    * `usuario`: email del usuario que crea la lista
 * Salida:
     * “Success”
     * “Error”
@@ -66,6 +67,38 @@
     * "No existe la cancion"
     * “Error” : error al hacer el commit
     * “Success”
+
+**Reordenar Listas**
+`/reorder`
+* Entrada:
+    * `lista`: id de la lista a modificar
+    * `before`: posición inicial de la cancion a mover
+    * `after`: posición final de la cancion a mover
+* Salida:
+    * "Error": error en la base de datos
+    * "Success" : todo bien
+
+**Añadir podcast a favoritos**
+`/podcast_fav`
+* Entrada:
+    * `nombre`: nombre del podcast
+    * `podcast`: id del podcast
+    * `email`: email del usuario
+* Salida:
+    * "Error"
+    * "Success"
+    * "No existe": no existe la lista
+
+**Eliminar podcast de favoritos**
+`/delete_podcast_fav`
+* Entrada:
+    * `podcast`: id del podcast
+    * `email`: email del usuario
+* Salida:
+    * "Error"
+    * "Success"
+    * "No existe el podcast"
+    * "No existe la lista": no existe la lista
 
 **Buscar**  
 `/search`
@@ -143,16 +176,5 @@
     * “No user”: usuario incorrecto, no existe
     * “Contraseña Incorrecta”: no coinciden las contraseñas
     * “Success” : todo bien, todo correcto y yo que me alegro
-
-**Reordenar Listas**
-`/reorder`
-* Entrada:
-    * `lista`: id de la lista a modificar
-    * `before`: posición inicial de la cancion a mover
-    * `after`: posición final de la cancion a mover
-* Salida:
-    * "Error": error en la base de datos
-    * "Success" : todo bien
-
 
 *Sujetos a cambio al añadir funcionalidades
