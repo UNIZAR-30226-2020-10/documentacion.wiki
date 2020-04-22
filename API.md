@@ -4,14 +4,29 @@
 `/list`
 * Entrada:  None
 * Salida:  
-    * [ {“ID”:, “Nombre” : x, “Artistas”:[], ”Album”: ,”URL”:, “Imagen” }, Id2{}, …]  
+    * [ {“ID”:, “Nombre” : x, “Artistas”:[], ”Album”: ,”URL”:, “Imagen” }, {}, …]  
     * “Error”
 
 **listar_listas**  
 `/list_lists`
+* Entrada:
+   * `usuario`
+* Salida:
+    * [ {“ID”:, “Nombre” : x, "Descripcion”: , ”Imagen”: }, {}, …]
+    * “Error”
+
+**listar_albums**  
+`/list_albums`
 * Entrada: None
 * Salida:
-    * [ {“ID”:, “Nombre” : x, Descripción”: , ”Imagen”: }, Id2{}, …]
+    * [ {“Nombre” : x, "Descripcion”: , "fecha":, ”Imagen”: , "Artistas":}, {}, …]
+    * “Error”
+
+**listar_artistas**  
+`/list_artists`
+* Entrada: None
+* Salida:
+    * [ {“Nombre” : x, "Pais": }, {}, …]
     * “Error”
 
 **listar datos de una lista**  
@@ -20,6 +35,24 @@
     * `lista` : id de la lista 
 * Salida:
     * {“ID”:, “Nombre” : x, Descripción”: ,  “Canciones”: [(listar_canciones)],”Imagen”: }
+    * "No existe la lista"
+    * “Error”
+
+**listar datos de un album**  
+`/list_albums_data`
+* Entrada:
+    * `album` : id de la lista 
+* Salida:
+    * {“Nombre” : x, "Descripcion”: , "fecha":, ”Imagen”: , "Artistas": , "Canciones": [(listar_canciones)]}
+    * "No existe la lista"
+    * “Error”
+
+**listar datos de un album**  
+`/list_albums_data`
+* Entrada:
+    * `album` : id de la lista 
+* Salida:
+    * {“Nombre” : x, "Pais": , "Albumes": [(list_albums)] }
     * "No existe la lista"
     * “Error”
 
