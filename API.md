@@ -35,7 +35,7 @@
     * `lista` : id de la lista 
 * Salida:
     * {“ID”:, “Nombre” : x, Descripción”: ,  “Canciones”: [(listar_canciones)],”Imagen”: }
-    * "No existe la lista"
+    * "No existe lista"
     * “Error”
 
 **listar datos de un album**  
@@ -44,16 +44,16 @@
     * `album` : id de la lista 
 * Salida:
     * {“Nombre” : x, "Descripcion”: , "fecha":, ”Imagen”: , "Artistas": , "Canciones": [(listar_canciones)]}
-    * "No existe la lista"
+    * "No existe album"
     * “Error”
 
-**listar datos de un album**  
-`/list_albums_data`
+**listar datos de un artista**  
+`/list_artist_data`
 * Entrada:
-    * `album` : id de la lista 
+    * `artista` : id del artista
 * Salida:
     * {“Nombre” : x, "Pais": , "Albumes": [(list_albums)] }
-    * "No existe la lista"
+    * "No existe artista"
     * “Error”
 
 **crear lista de reproducción**  
@@ -217,5 +217,5 @@
 * Salida:
     * {"Nombre": , "Password": ,"fecha": ,"Pais": ,"Foto": }
     * "Error"
-    * "No existe el usuario"
+    * "No existe usuario"
 *Sujetos a cambio al añadir funcionalidades
