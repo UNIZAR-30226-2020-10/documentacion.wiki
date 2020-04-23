@@ -210,4 +210,12 @@
     * “Contraseña Incorrecta”: no coinciden las contraseñas
     * “Success” : todo bien, todo correcto y yo que me alegro
 
+**Información de Usuario**
+`/info_usuario`
+* Entrada:
+    * `email`
+* Salida:
+    * {"Nombre": , "Password": ,"fecha": ,"Pais": ,"Foto": }
+    * "Error"
+    * "No existe el usuario"
 *Sujetos a cambio al añadir funcionalidades
