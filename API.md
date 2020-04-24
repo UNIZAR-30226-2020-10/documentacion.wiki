@@ -29,6 +29,15 @@
     * [ {“Nombre” : x, "Pais": }, {}, …]
     * “Error”
 
+**listar_podcast**  
+`/list_podcast`
+* Entrada: 
+    * `email`
+* Salida:
+    * [ Id1, Id2, ...]
+    * “Error”
+    * "No existe usuario"
+
 **listar datos de una lista**  
 `/list_data`
 * Entrada:
