@@ -133,6 +133,16 @@
     * "No existe el podcast"
     * "No existe la lista": no existe la lista
 
+**Eliminar podcast de favoritos**
+`/podcast_is_fav`
+* Entrada:
+    * `podcast`: id del podcast
+    * `email`: email del usuario
+* Salida:
+    * "Error"
+    * "true"
+    * "false"
+
 **Buscar**  
 `/search`
 * Entrada:
