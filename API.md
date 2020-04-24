@@ -218,4 +218,17 @@
     * {"Nombre": , "Password": ,"fecha": ,"Pais": ,"Foto": }
     * "Error"
     * "No existe usuario"
+
+**Modificar**
+`/modify`
+* Entrada:
+    * `email`
+    * `password`
+    * `fecha` -> MM(- | /)DD(- | /)AAAA
+    * `nombre`
+    * `pais`
+* Salida:
+    * "Success"
+    * "Error"
+    * "No existe usuario"
 *Sujetos a cambio al añadir funcionalidades
