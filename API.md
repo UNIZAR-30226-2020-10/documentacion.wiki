@@ -222,6 +222,7 @@
 **Modificar**
 `/modify`
 * Entrada:
+El email es obligatorio, los otros campos solo enviar si modificados
     * `email`
     * `password`
     * `fecha` -> MM(- | /)DD(- | /)AAAA
