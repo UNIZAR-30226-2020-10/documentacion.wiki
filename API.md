@@ -142,7 +142,7 @@
     * "No existe el podcast"
     * "No existe la lista": no existe la lista
 
-**Eliminar podcast de favoritos**
+**Saber si un podcast es favorito**
 `/podcast_is_fav`
 * Entrada:
     * `podcast`: id del podcast
