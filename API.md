@@ -149,8 +149,8 @@
     * `email`: email del usuario
 * Salida:
     * "Error"
-    * "true"
-    * "false"
+    * "True"
+    * "False"
 
 **Buscar**  
 `/search`
