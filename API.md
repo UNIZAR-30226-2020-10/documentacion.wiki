@@ -74,6 +74,7 @@
 * Salida:
     * “Success”
     * “Error”
+    * "No favoritos"
 
 **Eliminar lista de reproducción**  
 `/delete_list`
@@ -97,7 +98,7 @@
     * “Success”
 
 
-**Eliminar canción de lista de reproducción **
+**Eliminar canción de lista de reproducción**
 `/delete_from_list`
 * Entrada:*
     * `cancion`: id de la canción
