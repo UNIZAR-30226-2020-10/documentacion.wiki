@@ -1,4 +1,4 @@
-Asignatura de Ingeniería informática en la Universidad de Zaragoza (6 ects). Desarrollo de una aplicación de reproducción de música (similar a Spotify)
+Asignatura de Ingeniería informática en la Universidad de Zaragoza (6 ects). Desarrollo de una aplicación de reproducción de música
 
 **API** -> http://psoftware.herokuapp.com/  
 **Aplicación web** -> https://tuneitweb.herokuapp.com/
