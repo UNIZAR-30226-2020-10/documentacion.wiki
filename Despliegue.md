@@ -1,21 +1,28 @@
-# Local
-<img src="https://hoplasoftware.com/wp-content/uploads/2017/10/Dise%C3%B1o-sin-t%C3%ADtulo-62.png" width="300">
+Es necesario estar logueado en Heroku `heroku login`
+# API Backend
 
-Uso:
+Script: _despliegue.sh_
 
-Iniciar  
-`docker-compose up`
+## Development
+Despliegue local de Flask + PostgreSQL y población
+`despliegue.sh development`
 
-Si se ha cambiado la configuración de la imagen  
-`docker-compose build`
+## Test
+Ejecución de pruebas API y BD (sin poblar para pruebas)
+`despliegue.sh test`
 
-Apagado  
-`docker-compose stop`
+## Production
+Ejecución de pruebas API y BD local + despliegue en Heroku + poblar en Heroku  
+`despliegue.sh production`
 
-Eliminar contenedores  
-`docker-compose down`
+# Front-end Web
+## Development
+Despliegue local de Angular + Nginx
+`despliegue.sh development`
+
+## Production
+Despliegue en Heroku de Angular + Nginx
+`despliegue.sh production`
 
 
 
-# Cloud
-<img src="https://lh3.googleusercontent.com/proxy/Cxx50XSfCejasqM5ZBGdFnJKGLVANf-rpAB2FDnvtDVlZUki-Tu75hon3q9d8jOpj3LyEGKuvDcIXsPdeMNnduZOjHHOgBztkzVk5EFD9yl8cWtVUVtC" width="300">
