@@ -160,6 +160,16 @@
     * "True"
     * "False"
 
+**Saber si una cancion es favorito**
+`/is_fav`
+* Entrada:
+    * `cancion`: id de la cancion
+    * `email`: email del usuario
+* Salida:
+    * "Error"
+    * "True"
+    * "False"
+
 **Buscar**  
 `/search`
 * Entrada:
@@ -259,4 +269,12 @@ El email es obligatorio, los otros campos solo enviar si modificados
     * "Success"
     * "Error"
     * "No existe usuario"
+
+**Buscar Usuarios**
+`/search_users`
+* Entrada:
+    * `nombre`
+* Salida:
+    * [{"Nombre": nombre, "Imagen": url_imagen, "Email": email},  {...}]
+    * "Error"
 *Sujetos a cambio al añadir funcionalidades
