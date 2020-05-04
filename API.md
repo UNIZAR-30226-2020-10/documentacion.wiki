@@ -38,6 +38,13 @@
     * “Error”
     * "No existe usuario"
 
+**listar_categorias**  
+`/list_categories`
+* Entrada: 
+* Salida:
+    * [ Categoria1, Categoria2, etc]
+    * “Error”
+
 **listar datos de una lista**  
 `/list_data`
 * Entrada:
