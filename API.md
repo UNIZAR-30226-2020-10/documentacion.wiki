@@ -45,6 +45,42 @@
     * [ Categoria1, Categoria2, etc]
     * “Error”
 
+**listar_suscripciones**  
+`/list_suscriptions`
+* Entrada: 
+    * `email`
+* Salida:
+    * [("/list_artists")]
+    * “Error”
+    * "No existe usuario"
+
+**listar_amistades**  
+`/list_friends`
+* Entrada: 
+    * `email`
+* Salida:
+    * [{"Nombre": , "Imagen": , "Email": }, {…}]
+    * “Error”
+    * "No existe usuario"
+
+**listar_peticiones_enviadas**  
+`/list_peticiones_enviadas`
+* Entrada: 
+    * `email`
+* Salida:
+    * [{"Id": , "Emisor": email, "Receptor": email}, {…}]
+    * “Error”
+    * "No existe usuario"
+
+**listar_peticiones_recibidas**  
+`/list_peticiones_recibidas`
+* Entrada: 
+    * `email`
+* Salida:
+    * [{"Id": , "Emisor": email, "Receptor": email}, {…}]
+    * “Error”
+    * "No existe usuario"
+
 **listar datos de una lista**  
 `/list_lists_data`
 * Entrada:
@@ -246,6 +282,7 @@
     * “No user”: usuario incorrecto, no existe
     * “Contraseña Incorrecta”: no coinciden las contraseñas
     * “Success” : todo bien, todo correcto y yo que me alegro
+    * "Sin confirmar": no se ha confirmado el usuario
 
 **Información de Usuario**
 `/info_usuario`
@@ -277,4 +314,56 @@ El email es obligatorio, los otros campos solo enviar si modificados
 * Salida:
     * [{"Nombre": nombre, "Imagen": url_imagen, "Email": email},  {...}]
     * "Error"
-*Sujetos a cambio al añadir funcionalidades
+
+**Suscribir a artista**
+`/suscription`
+* Entrada:
+    * `email`: email del usuario
+    * `artista`: nombre del artista
+* Salida:
+    * "Success"
+    * "No existe usuario"
+    * "No existe artista"
+    * "Error"
+
+**Dessuscribirse de un artista**
+`/unsuscribe`
+* Entrada:
+    * `email`: email del usuario
+    * `artista`: nombre del artista
+* Salida:
+    * "Success"
+    * "No existe usuario"
+    * "No existe artista"
+    * "Error"
+
+**Solucitud de amistad**
+`/solicitud_amistad`
+* Entrada:
+    * `emisor`: email del usuario emisor
+    * `receptor`: email del usuario receptor
+* Salida:
+    * "Success"
+    * "No existe emisor"
+    * "No existe receptor"
+    * "Error"
+
+**Responder_peticion**
+`/responder_peticion`
+* Entrada:
+    * `peticion`: id de la peticion
+    * `respuesta`: "Acepto", o lo que sea, mejor "Rechazo"
+* Salida:
+    * "Success"
+    * "Error"
+
+**Eliminar amigo**
+`/delete_friend`
+* Entrada:
+    * `email`: email del usuario
+    * `amigo`: email del amigo a eliminar
+* Salida:
+    * "Success"
+    * "No existe usuario"
+    * "No existe amigo"
+    * "Error"
