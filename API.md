@@ -261,6 +261,12 @@
     * “Fecha incorrecta”: formato de fecha no válido
     * “Success” : todo bien, todo correcto y yo que me alegro
 
+**Confirmar usuario**
+'/confirm/<token>'
+* Salida:
+    * "Ya estaba confirmado"
+    * "Confirmación de <email del usuario> exitosa"
+
 **Eliminar Usuarios**  
 `/delete_user`
 * Entrada:
