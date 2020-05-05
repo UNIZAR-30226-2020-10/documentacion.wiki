@@ -46,7 +46,7 @@
     * “Error”
 
 **listar datos de una lista**  
-`/list_data`
+`/list_lists_data`
 * Entrada:
     * `lista` : id de la lista 
 * Salida:
