@@ -262,7 +262,7 @@
     * “Success” : todo bien, todo correcto y yo que me alegro
 
 **Confirmar usuario**
-'/confirm/<token>'
+'/confirm_email/<token>'
 * Salida:
     * "Ya estaba confirmado"
     * "Confirmación de <email del usuario> exitosa"
