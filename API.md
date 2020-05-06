@@ -313,6 +313,7 @@ El email y la contraseña son obligatorio, los otros campos solo enviar si modif
     * "Success"
     * "Error"
     * "No existe usuario"
+    * "Contraseña incorrecta"
 
 **Buscar Usuarios**
 `/search_users`
