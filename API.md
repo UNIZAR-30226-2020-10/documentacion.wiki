@@ -302,9 +302,10 @@
 **Modificar**
 `/modify`
 * Entrada:
-El email es obligatorio, los otros campos solo enviar si modificados
+El email y la contraseña son obligatorio, los otros campos solo enviar si modificados
     * `email`
     * `password`
+    * 'new_password'
     * `fecha` -> MM(- | /)DD(- | /)AAAA
     * `nombre`
     * `pais`
