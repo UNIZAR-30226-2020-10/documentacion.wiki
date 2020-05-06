@@ -383,4 +383,15 @@ El email y la contraseña son obligatorio, los otros campos solo enviar si modif
    * `cancion`: id de la cancion
    * `segundo`: segundo de la cancion en que se dejo de escuchar
 * Salida:
+   * "Success"
+   * "Error"
+   * "No existe usuario"
+
+**Obtener la información de la ultima cancin de un usuario**
+`/get_last_song`
+* Entrada
+   * `email`: email del usuario
+* Salida:
    * {"Cancion": (`/list`) or null, "Segundo": entero or null} Valores null si todavía no hay ultima cancion
+   * "Error"
+   * "No existe usuario"
