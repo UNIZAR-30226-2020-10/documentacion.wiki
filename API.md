@@ -10,7 +10,7 @@
 **listar_listas**  
 `/list_lists`
 * Entrada:
-   * `usuario`
+   * `usuario`: email del usuario cuyas listas se quieren mostrar
 * Salida:
     * [ {“ID”:, “Nombre” : x, "Descripcion”: , ”Imagen”: }, {}, …]
     * “Error”
@@ -32,7 +32,7 @@
 **listar_podcast**  
 `/list_podcast`
 * Entrada: 
-    * `email`
+    * `email`: email del usuario cuyos podcast se muestran
 * Salida:
     * [ Id1, Id2, ...]
     * “Error”
@@ -48,7 +48,7 @@
 **listar_suscripciones**  
 `/list_suscriptions`
 * Entrada: 
-    * `email`
+    * `email`: email del usuario cuya información se muestra
 * Salida:
     * [("/list_artists")]
     * “Error”
@@ -57,7 +57,7 @@
 **listar_amistades**  
 `/list_friends`
 * Entrada: 
-    * `email`
+    * `email`: email del usuario cuya información se muestra
 * Salida:
     * [{"Nombre": , "Imagen": , "Email": }, {…}]
     * “Error”
@@ -66,7 +66,7 @@
 **listar_peticiones_enviadas**  
 `/list_peticiones_enviadas`
 * Entrada: 
-    * `email`
+    * `email`: email del usuario cuya información se muestra
 * Salida:
     * [{"Id": , "Emisor": email, "Receptor": email}, {…}]
     * “Error”
@@ -75,7 +75,7 @@
 **listar_peticiones_recibidas**  
 `/list_peticiones_recibidas`
 * Entrada: 
-    * `email`
+    * `email`: email del usuario cuya información se muestra
 * Salida:
     * [{"Id": , "Emisor": email, "Receptor": email}, {…}]
     * “Error”
@@ -93,7 +93,7 @@
 **listar datos de un album**  
 `/list_albums_data`
 * Entrada:
-    * `album` : id de la lista 
+    * `album` : id del album
 * Salida:
     * {“Nombre” : x, "Descripcion”: , "fecha":, ”Imagen”: , "Artistas": , "Canciones": [(listar_canciones)]}
     * "No existe album"
@@ -375,3 +375,12 @@ El email y la contraseña son obligatorio, los otros campos solo enviar si modif
     * "No existe usuario"
     * "No existe amigo"
     * "Error"
+
+**Establecer cancion como ultima escuchada por un usuario**
+`/set_last_song`
+* Entrada:
+   * `email`: email del usuario
+   * `cancion`: id de la cancion
+   * `segundo`: segundo de la cancion en que se dejo de escuchar
+* Salida:
+   * {"Cancion": (`/list`) or null, "Segundo": entero or null} Valores null si todavía no hay ultima cancion
