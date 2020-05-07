@@ -4,7 +4,7 @@
 `/list`
 * Entrada:  None
 * Salida:  
-    * [ {“ID”:, “Nombre” : x, “Artistas”:[], ”Album”: ,”URL”:, “Imagen” }, {}, …]  
+    * [ {“ID”:, “Nombre” : x, “Artistas”:[], ”Album”: ,”URL”:, “Imagen” , "Categoria":}, {}, …]  
     * “Error”
 
 **listar_listas**  
