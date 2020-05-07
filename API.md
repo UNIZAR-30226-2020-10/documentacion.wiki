@@ -233,7 +233,7 @@
 **Filtrar categorias**
 `/filter_category`
 * Entrada:
-    * [ “Rock”, “Pop”, etc ]: lista de categorías a filtrar
+    * `categorías`: [ “Rock”, “Pop”, etc ]: lista de categorías a filtrar
 * Salida:
     * [ {“ID”:, “Nombre” : x, “Artistas”:[], ”Album”: ,”URL”:, “Imagen” }, Id2{}, …]
 
