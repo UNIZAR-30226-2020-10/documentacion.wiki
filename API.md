@@ -68,7 +68,7 @@
 * Entrada: 
     * `email`: email del usuario cuya información se muestra
 * Salida:
-    * [{"Id": , "Emisor": email, "Receptor": email}, {…}]
+    * [{"Id": , "Emisor": (info_usuario), "Receptor": (info_usuario)}, {…}]
     * “Error”
     * "No existe usuario"
 
@@ -77,7 +77,7 @@
 * Entrada: 
     * `email`: email del usuario cuya información se muestra
 * Salida:
-    * [{"Id": , "Emisor": email, "Receptor": email}, {…}]
+    * [{"Id": , "Emisor": (info_usuario), "Receptor": (info_usuario)}, {…}]
     * “Error”
     * "No existe usuario"
 
