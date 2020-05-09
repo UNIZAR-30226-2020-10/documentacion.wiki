@@ -320,7 +320,7 @@ El email y la contraseña son obligatorio, los otros campos solo enviar si modif
 * Entrada:
     * `nombre`
 * Salida:
-    * [{"Nombre": nombre, "Imagen": url_imagen, "Email": email},  {...}]
+    * [{"Nombre": nombre, "Imagen": url_imagen, "Email": email, "Fecha": fecha, "Pais": pais, "Token", token},  {...}]
     * "Error"
 
 **Suscribir a artista**
