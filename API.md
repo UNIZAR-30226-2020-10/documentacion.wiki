@@ -395,3 +395,22 @@ El email y la contraseña son obligatorio, los otros campos solo enviar si modif
    * {"Cancion": (`/list`) or null, "Segundo": entero or null} Valores null si todavía no hay ultima cancion
    * "Error"
    * "No existe usuario"
+
+**Establecer el token de un usuario**
+`/set_token`
+* Entrada
+   * `email`: email del usuario
+   * `token`: token a escribir
+* Salida:
+   * "Success"
+   * "Error"
+   * "No existe usuario"
+
+**Obtener el token de un usuario**
+`/get_token`
+* Entrada
+   * `email`: email del usuario
+* Salida:
+   * Token, string de hasta 200 chars
+   * "Error"
+   * "No existe usuario"
