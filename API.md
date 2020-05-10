@@ -354,6 +354,7 @@ El email y la contraseña son obligatorio, los otros campos solo enviar si modif
     * "Success"
     * "No existe emisor"
     * "No existe receptor"
+    * "Mismo usuario"
     * "Error"
 
 **Responder_peticion**
