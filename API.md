@@ -49,7 +49,7 @@ Devuelve una lista con los podcast favoritos de un usuario
 Devuelve una lista con todas las categorias
 * Entrada: 
 * Salida:
-    * [ Categoria1, Categoria2, etc]
+    * [{"Nombre": , "Imagen": } {}]
     * “Error”
 ***
 **listar_suscripciones**  
