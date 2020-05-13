@@ -551,3 +551,13 @@ Elimina la compartición de una lista de reproducción
     * "No existe": no existe la compartición a eliminar
     * "Error"
     * "Success"
+***
+**Quitar la notificación de un elemento compartido**
+`/unshare_list`  
+Pone a false el flag de mostrar notificación de un elemento compartido
+* Entrada
+    * `elemento`: id del elemento
+* Salida
+    * "No existe": no existe la compartición a eliminar
+    * "Error"
+    * "Success"
