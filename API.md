@@ -31,7 +31,7 @@ Devuelve una lista con todos los álbumes existentes
 Devuelve una lista con todos los artistas existentes
 * Entrada: None
 * Salida:
-    * [ {“Nombre” : x, "Pais": }, {}, …]
+    * [ {“Nombre” : x, "Pais": , "Imagen": }, {}, …]
     * “Error”
 ***
 **listar_podcast**  
@@ -158,7 +158,7 @@ Devuelve un diccionario con los datos de un artista
 * Entrada:
     * `artista` : id del artista
 * Salida:
-    * {“Nombre” : x, "Pais": , "Albumes": [(list_albums)] }
+    * {“Nombre” : x, "Pais": , "Imagen": , "Albumes": [(list_albums)] }
     * "No existe artista"
     * “Error”
 ***
