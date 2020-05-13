@@ -1,12 +1,12 @@
 **URL**: https://psoftware.herokuapp.com/  
-
+***
 **listar_canciones**
 `/list`
 * Entrada:  None
 * Salida:  
     * [ {“ID”:, “Nombre” : x, “Artistas”:[], ”Album”: ,”URL”:, “Imagen” , "Categorias":}, {}, …]  
     * “Error”
-
+***
 **listar_listas**  
 `/list_lists`
 * Entrada:
@@ -14,21 +14,21 @@
 * Salida:
     * [ {“ID”:, “Nombre” : x, "Descripcion”: , ”Imagen”: }, {}, …]
     * “Error”
-
+***
 **listar_albums**  
 `/list_albums`
 * Entrada: None
 * Salida:
     * [ {“Nombre” : x, "Descripcion”: , "fecha":, ”Imagen”: , "Artistas":}, {}, …]
     * “Error”
-
+***
 **listar_artistas**  
 `/list_artists`
 * Entrada: None
 * Salida:
     * [ {“Nombre” : x, "Pais": }, {}, …]
     * “Error”
-
+***
 **listar_podcast**  
 `/list_podcast`
 * Entrada: 
@@ -37,14 +37,14 @@
     * [ Id1, Id2, ...]
     * “Error”
     * "No existe usuario"
-
+***
 **listar_categorias**  
 `/list_categories`
 * Entrada: 
 * Salida:
     * [ Categoria1, Categoria2, etc]
     * “Error”
-
+***
 **listar_suscripciones**  
 `/list_suscriptions`
 * Entrada: 
@@ -53,7 +53,7 @@
     * [("/list_artists")]
     * “Error”
     * "No existe usuario"
-
+***
 **listar_amistades**  
 `/list_friends`
 * Entrada: 
@@ -62,7 +62,7 @@
     * [{"Nombre": , "Imagen": , "Email": }, {…}]
     * “Error”
     * "No existe usuario"
-
+***
 **listar_peticiones_enviadas**  
 `/list_peticiones_enviadas`
 * Entrada: 
@@ -71,7 +71,7 @@
     * [{"ID": , "Emisor": (info_usuario), "Receptor": (info_usuario)}, {…}]
     * “Error”
     * "No existe usuario"
-
+***
 **listar_peticiones_recibidas**  
 `/list_peticiones_recibidas`
 * Entrada: 
@@ -80,7 +80,7 @@
     * [{"ID": , "Emisor": (info_usuario), "Receptor": (info_usuario)}, {…}]
     * “Error”
     * "No existe usuario"
-
+***
 **listar_listas_compartidas**  
 `/list_listas_compartidas`
 * Entrada: 
@@ -89,7 +89,7 @@
     * [{"ID": , "Emisor": (info_usuario), "Receptor": (info_usuario), "Lista": (list_lists_data)}, {…}]
     * “Error”
     * "No existe usuario"
-
+***
 **listar_listas_compartidas_conmigo**  
 `/list_listas_compartidas_conmigo`
 * Entrada: 
@@ -98,7 +98,7 @@
     * [{"ID": , "Emisor": (info_usuario), "Receptor": (info_usuario), "Lista": (list_lists_data : sin canciones)}, {…}]
     * “Error”
     * "No existe usuario"
-
+***
 **listar_canciones_compartidas**  
 `/list_canciones_compartidas`
 * Entrada: 
@@ -107,7 +107,7 @@
     * [{"ID": , "Emisor": (info_usuario), "Receptor": (info_usuario), "Cancion": (list_song_data)}, {…}]
     * “Error”
     * "No existe usuario"
-
+***
 **listar_canciones_compartidas_conmigo**  
 `/list_canciones_compartidas_conmigo`
 * Entrada: 
@@ -116,7 +116,7 @@
     * [{"ID": , "Emisor": (info_usuario), "Receptor": (info_usuario), "Cancion": (list_song_data)}, {…}]
     * “Error”
     * "No existe usuario"
-
+***
 **listar datos de una lista**  
 `/list_lists_data`
 * Entrada:
@@ -125,7 +125,7 @@
     * {“ID”:, “Nombre” : x, Descripción”: ,  “Canciones”: [(listar_canciones)],”Imagen”: }
     * "No existe lista"
     * “Error”
-
+***
 **listar datos de un album**  
 `/list_albums_data`
 * Entrada:
@@ -134,7 +134,7 @@
     * {“Nombre” : x, "Descripcion”: , "fecha":, ”Imagen”: , "Artistas": , "Canciones": [(listar_canciones)]}
     * "No existe album"
     * “Error”
-
+***
 **listar datos de un artista**  
 `/list_artist_data`
 * Entrada:
@@ -143,7 +143,7 @@
     * {“Nombre” : x, "Pais": , "Albumes": [(list_albums)] }
     * "No existe artista"
     * “Error”
-
+***
 **crear lista de reproducción**  
 `/create_list`
 * Entrada:*
@@ -154,7 +154,7 @@
     * “Success”
     * “Error”
     * "No favoritos"
-
+***
 **Eliminar lista de reproducción**  
 `/delete_list`
 * Entrada:*
@@ -162,7 +162,7 @@
 * Salida:
     * “Error”
     * “Success”
-
+***
 **Añadir canción a lista de reproducción**  
 `/add_to_list`
 * Entrada:*
@@ -175,8 +175,7 @@
     * "No existe la cancion"
     * “Error” : error al hacer el commit
     * “Success”
-
-
+***
 **Eliminar canción de lista de reproducción**
 `/delete_from_list`
 * Entrada:*
@@ -189,7 +188,7 @@
     * "No existe la cancion"
     * “Error” : error al hacer el commit
     * “Success”
-
+***
 **Reordenar Listas**
 `/reorder`
 * Entrada:
@@ -199,7 +198,7 @@
 * Salida:
     * "Error": error en la base de datos
     * "Success" : todo bien
-
+***
 **Añadir podcast a favoritos**
 `/podcast_fav`
 * Entrada:
@@ -210,7 +209,7 @@
     * "Error"
     * "Success"
     * "No existe": no existe la lista
-
+***
 **Eliminar podcast de favoritos**
 `/delete_podcast_fav`
 * Entrada:
@@ -221,7 +220,7 @@
     * "Success"
     * "No existe el podcast"
     * "No existe la lista": no existe la lista
-
+***
 **Saber si un podcast es favorito**
 `/podcast_is_fav`
 * Entrada:
@@ -231,7 +230,7 @@
     * "Error"
     * "True"
     * "False"
-
+***
 **Saber si una cancion es favorito**
 `/is_fav`
 * Entrada:
@@ -241,7 +240,7 @@
     * "Error"
     * "True"
     * "False"
-
+***
 **Buscar**  
 `/search`
 * Entrada:
@@ -251,7 +250,7 @@
          "Albums": (list_albums)
          "Artistas": (list_artists)
       }]
-
+***
 **Buscar_en_lista** 
 `/search_in_list`
 * Entrada:
@@ -261,21 +260,21 @@
     * [ {“ID”:, “Nombre” : x, “Artistas”:[], ”Album”: ,”URL”:, “Imagen” }, Id2{}, …]
     * "No existe la lista"
     * "Error"
-
+***
 **Buscar_lista**  
 `/search_list`
 * Entrada:
     * `lista` : nombre o parte del nombre de la lista
 * Salida:
 [ {“ID”:, “Nombre” : x, Descripción”: , ”Imagen”: }, Id2{}, …]
-
+***
 **Filtrar categorias**
 `/filter_category`
 * Entrada:
     * `categorías`: [ “Rock”, “Pop”, etc ]: lista de categorías a filtrar
 * Salida:
     * [ {“ID”:, “Nombre” : x, “Artistas”:[], ”Album”: ,”URL”:, “Imagen” }, Id2{}, …]
-
+***
 **Filtrar categorias en lista**  
 `/filter_category_in_list`
 * Entrada:  
@@ -285,7 +284,7 @@
     * [ {“ID”:, “Nombre” : x, “Artistas”:[], ”Album”: ,”URL”:, “Imagen” }, Id2{}, …]
     * "No existe la lista"
     * "Error"
-
+***
 **Registro**  
 `/register`
 * Entrada:
@@ -299,13 +298,13 @@
     * “Clave duplicada”: ya está registrado
     * “Fecha incorrecta”: formato de fecha no válido
     * “Success” : todo bien, todo correcto y yo que me alegro
-
+***
 **Confirmar usuario**
 '/confirm_email/<token>'
 * Salida:
     * "Ya estaba confirmado"
     * "Confirmación de <email del usuario> exitosa"
-
+***
 **Eliminar Usuarios**  
 `/delete_user`
 * Entrada:
@@ -316,7 +315,7 @@
     * "No user”: usuario incorrecto, no existe
     * “Contraseña Incorrecta”: no coinciden las contraseñas
     * “Success” : todo bien, todo correcto y yo que me alegro
-
+***
 **Inicio Sesión**  
 `/sign_in`
 * Entrada:
@@ -328,7 +327,7 @@
     * “Contraseña Incorrecta”: no coinciden las contraseñas
     * “Success” : todo bien, todo correcto y yo que me alegro
     * "Sin confirmar": no se ha confirmado el usuario
-
+***
 **Información de Usuario**
 `/info_usuario`
 * Entrada:
@@ -337,7 +336,7 @@
     * {"Nombre": , "Password": ,"fecha": ,"Pais": ,"Foto": }
     * "Error"
     * "No existe usuario"
-
+***
 **Modificar**
 `/modify`
 * Entrada:
@@ -353,7 +352,7 @@ El email y la contraseña son obligatorio, los otros campos solo enviar si modif
     * "Error"
     * "No existe usuario"
     * "Contraseña incorrecta"
-
+***
 **Buscar Usuarios**
 `/search_users`
 * Entrada:
@@ -361,7 +360,7 @@ El email y la contraseña son obligatorio, los otros campos solo enviar si modif
 * Salida:
     * [{"Nombre": nombre, "Imagen": url_imagen, "Email": email, "Fecha": fecha, "Pais": pais, "Token", token},  {...}]
     * "Error"
-
+***
 **Suscribir a artista**
 `/suscription`
 * Entrada:
@@ -372,7 +371,7 @@ El email y la contraseña son obligatorio, los otros campos solo enviar si modif
     * "No existe usuario"
     * "No existe artista"
     * "Error"
-
+***
 **Dessuscribirse de un artista**
 `/unsuscribe`
 * Entrada:
@@ -383,7 +382,7 @@ El email y la contraseña son obligatorio, los otros campos solo enviar si modif
     * "No existe usuario"
     * "No existe artista"
     * "Error"
-
+***
 **Solucitud de amistad**
 `/solicitud_amistad`
 * Entrada:
@@ -395,7 +394,7 @@ El email y la contraseña son obligatorio, los otros campos solo enviar si modif
     * "No existe receptor"
     * "Mismo usuario"
     * "Error"
-
+***
 **Responder_peticion**
 `/responder_peticion`
 * Entrada:
@@ -404,7 +403,7 @@ El email y la contraseña son obligatorio, los otros campos solo enviar si modif
 * Salida:
     * "Success"
     * "Error"
-
+***
 **Eliminar amigo**
 `/delete_friend`
 * Entrada:
@@ -415,7 +414,7 @@ El email y la contraseña son obligatorio, los otros campos solo enviar si modif
     * "No existe usuario"
     * "No existe amigo"
     * "Error"
-
+***
 **Establecer cancion como ultima escuchada por un usuario**
 `/set_last_song`
 * Entrada:
@@ -426,7 +425,7 @@ El email y la contraseña son obligatorio, los otros campos solo enviar si modif
    * "Success"
    * "Error"
    * "No existe usuario"
-
+***
 **Obtener la información de la ultima cancin de un usuario**
 `/get_last_song`
 * Entrada
@@ -435,7 +434,7 @@ El email y la contraseña son obligatorio, los otros campos solo enviar si modif
    * {"Cancion": (`/list`) or null, "Segundo": entero or null} Valores null si todavía no hay ultima cancion
    * "Error"
    * "No existe usuario"
-
+***
 **Establecer el token de un usuario**
 `/set_token`
 * Entrada
@@ -445,7 +444,7 @@ El email y la contraseña son obligatorio, los otros campos solo enviar si modif
    * "Success"
    * "Error"
    * "No existe usuario"
-
+***
 **Obtener el token de un usuario**
 `/get_token`
 * Entrada
