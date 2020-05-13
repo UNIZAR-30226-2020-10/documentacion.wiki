@@ -1,37 +1,42 @@
 
 **URL**: https://psoftware.herokuapp.com/  
 ***
-**listar_canciones**
-`/list`
+**listar_canciones**  
+`/list`  
+Devuelve una lista con todas las canciones
 * Entrada:  None
 * Salida:  
     * [ {“ID”:, “Nombre” : x, “Artistas”:[], ”Album”: ,”URL”:, “Imagen” , "Categorias":}, {}, …]  
     * “Error”
 ***
 **listar_listas**  
-`/list_lists`
+`/list_lists`  
+Devuelve una lista con las listas de reproducción de un usuario
 * Entrada:
    * `usuario`: email del usuario cuyas listas se quieren mostrar
 * Salida:
     * [ {“ID”:, “Nombre” : x, "Descripcion”: , ”Imagen”: }, {}, …]
     * “Error”
 ***
-**[listar_albums]**  
-`/list_albums`
+**listar_albums**  
+`/list_albums`  
+Devuelve una lista con todos los álbumes existentes
 * Entrada: None
 * Salida:
     * [ {“Nombre” : x, "Descripcion”: , "fecha":, ”Imagen”: , "Artistas":}, {}, …]
     * “Error”
 ***
 **listar_artistas**  
-`/list_artists`
+`/list_artists`  
+Devuelve una lista con todos los artistas existentes
 * Entrada: None
 * Salida:
     * [ {“Nombre” : x, "Pais": }, {}, …]
     * “Error”
 ***
 **listar_podcast**  
-`/list_podcast`
+`/list_podcast`  
+Devuelve una lista con los podcast favoritos de un usuario
 * Entrada: 
     * `email`: email del usuario cuyos podcast se muestran
 * Salida:
@@ -40,14 +45,16 @@
     * "No existe usuario"
 ***
 **listar_categorias**  
-`/list_categories`
+`/list_categories`  
+Devuelve una lista con todas las categorias
 * Entrada: 
 * Salida:
     * [ Categoria1, Categoria2, etc]
     * “Error”
 ***
 **listar_suscripciones**  
-`/list_suscriptions`
+`/list_suscriptions`  
+Devuelve una lista con los artistas a los que esta suscrito un usuario
 * Entrada: 
     * `email`: email del usuario cuya información se muestra
 * Salida:
@@ -56,8 +63,9 @@
     * "No existe usuario"
 ***
 **listar_amistades**  
-`/list_friends`
-* Entrada: 
+`/list_friends`  
+Devuelve una lista con los amigos de un usuario
+* Entrada:
     * `email`: email del usuario cuya información se muestra
 * Salida:
     * [{"Nombre": , "Imagen": , "Email": }, {…}]
@@ -65,7 +73,8 @@
     * "No existe usuario"
 ***
 **listar_peticiones_enviadas**  
-`/list_peticiones_enviadas`
+`/list_peticiones_enviadas`  
+Devuelve una lista con las solicitudes de amistad enviadas por un usuario
 * Entrada: 
     * `email`: email del usuario cuya información se muestra
 * Salida:
@@ -74,7 +83,8 @@
     * "No existe usuario"
 ***
 **listar_peticiones_recibidas**  
-`/list_peticiones_recibidas`
+`/list_peticiones_recibidas`  
+Devuelve una lista con las solicitudes de amistad recibidas por un usuario
 * Entrada: 
     * `email`: email del usuario cuya información se muestra
 * Salida:
@@ -83,7 +93,8 @@
     * "No existe usuario"
 ***
 **listar_listas_compartidas**  
-`/list_listas_compartidas`
+`/list_listas_compartidas`  
+Devuelve una lista con las listas de reproducción compartidas por un usuario
 * Entrada: 
     * `email`: email del usuario cuya información se muestra
 * Salida:
@@ -92,7 +103,8 @@
     * "No existe usuario"
 ***
 **listar_listas_compartidas_conmigo**  
-`/list_listas_compartidas_conmigo`
+`/list_listas_compartidas_conmigo`  
+Devuelve una lista con las listas compartidas a un usuario
 * Entrada: 
     * `email`: email del usuario cuya información se muestra
 * Salida:
@@ -101,7 +113,8 @@
     * "No existe usuario"
 ***
 **listar_canciones_compartidas**  
-`/list_canciones_compartidas`
+`/list_canciones_compartidas`  
+Devuelve una lista con las canciones compartidas por un usuario
 * Entrada: 
     * `email`: email del usuario cuya información se muestra
 * Salida:
@@ -110,7 +123,8 @@
     * "No existe usuario"
 ***
 **listar_canciones_compartidas_conmigo**  
-`/list_canciones_compartidas_conmigo`
+`/list_canciones_compartidas_conmigo`  
+Devuelve la lista de canciones compartidas a un usuario
 * Entrada: 
     * `email`: email del usuario cuya información se muestra
 * Salida:
@@ -175,6 +189,7 @@
     * “Error_cancion”: error al encontrar la canción
     * "No existe la cancion"
     * “Error” : error al hacer el commit
+    * "Ya existe": la cancion ya esta en la lista de reproduccion
     * “Success”
 ***
 **Eliminar canción de lista de reproducción**
@@ -394,6 +409,7 @@ El email y la contraseña son obligatorio, los otros campos solo enviar si modif
     * "No existe emisor"
     * "No existe receptor"
     * "Mismo usuario"
+    * "Ya hay una solicitud pendiente"
     * "Error"
 ***
 **Responder_peticion**
