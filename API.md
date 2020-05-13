@@ -13,7 +13,7 @@ Devuelve una lista con todas las canciones
 `/list_lists`  
 Devuelve una lista con las listas de reproducción de un usuario
 * Entrada:
-   * `usuario`: email del usuario cuyas listas se quieren mostrar
+   * `email`: email del usuario cuyas listas se quieren mostrar
 * Salida:
     * [ {“ID”:, “Nombre” : x, "Descripcion”: , ”Imagen”: }, {}, …]
     * “Error”
@@ -133,7 +133,8 @@ Devuelve la lista de canciones compartidas a un usuario
     * "No existe usuario"
 ***
 **listar datos de una lista**  
-`/list_lists_data`
+`/list_lists_data`  
+Devuelve un diccionario con los datos de una lista de reproduccion
 * Entrada:
     * `lista` : id de la lista 
 * Salida:
@@ -142,7 +143,8 @@ Devuelve la lista de canciones compartidas a un usuario
     * “Error”
 ***
 **listar datos de un album**  
-`/list_albums_data`
+`/list_albums_data`  
+Devuelve un diccionario con los datos de un album
 * Entrada:
     * `album` : id del album
 * Salida:
@@ -151,7 +153,8 @@ Devuelve la lista de canciones compartidas a un usuario
     * “Error”
 ***
 **listar datos de un artista**  
-`/list_artist_data`
+`/list_artist_data`  
+Devuelve un diccionario con los datos de un artista
 * Entrada:
     * `artista` : id del artista
 * Salida:
@@ -160,18 +163,20 @@ Devuelve la lista de canciones compartidas a un usuario
     * “Error”
 ***
 **crear lista de reproducción**  
-`/create_list`
+`/create_list`  
+Crea una lista de reproducción para un usuario
 * Entrada:*
     * `lista`: nombre de la lista
     * `desc`: descripción
-    * `usuario`: email del usuario que crea la lista
+    * `email`: email del usuario que crea la lista
 * Salida:
     * “Success”
     * “Error”
     * "No favoritos"
 ***
 **Eliminar lista de reproducción**  
-`/delete_list`
+`/delete_list`  
+Borra una lista de reproducción de un usuario
 * Entrada:*
     * `lista`: id de la lista
 * Salida:
@@ -179,7 +184,8 @@ Devuelve la lista de canciones compartidas a un usuario
     * “Success”
 ***
 **Añadir canción a lista de reproducción**  
-`/add_to_list`
+`/add_to_list`  
+Añade una canción a una lista de reproducción
 * Entrada:*
     * `cancion`: id de la canción
     * `lista` : id de la lista
@@ -193,7 +199,8 @@ Devuelve la lista de canciones compartidas a un usuario
     * “Success”
 ***
 **Eliminar canción de lista de reproducción**
-`/delete_from_list`
+`/delete_from_list`  
+Borra una canción de una lista de reproducción
 * Entrada:*
     * `cancion`: id de la canción
     * `lista` : id de la lista
@@ -206,7 +213,8 @@ Devuelve la lista de canciones compartidas a un usuario
     * “Success”
 ***
 **Reordenar Listas**
-`/reorder`
+`/reorder`  
+Permite recolocar una canción en otra posición dentro de una lista de reproducción
 * Entrada:
     * `lista`: id de la lista a modificar
     * `before`: posición inicial de la cancion a mover
@@ -216,7 +224,8 @@ Devuelve la lista de canciones compartidas a un usuario
     * "Success" : todo bien
 ***
 **Añadir podcast a favoritos**
-`/podcast_fav`
+`/podcast_fav`  
+Añade un podcast a la lista de podcast favoritos de un usuario
 * Entrada:
     * `nombre`: nombre del podcast
     * `podcast`: id del podcast
@@ -227,7 +236,8 @@ Devuelve la lista de canciones compartidas a un usuario
     * "No existe": no existe la lista
 ***
 **Eliminar podcast de favoritos**
-`/delete_podcast_fav`
+`/delete_podcast_fav`  
+Elimina un podcast de favoritos de un usuario
 * Entrada:
     * `podcast`: id del podcast
     * `email`: email del usuario
@@ -238,7 +248,8 @@ Devuelve la lista de canciones compartidas a un usuario
     * "No existe la lista": no existe la lista
 ***
 **Saber si un podcast es favorito**
-`/podcast_is_fav`
+`/podcast_is_fav`  
+Devuelve true si el podcast esta en la lista de favoritos de un usuario
 * Entrada:
     * `podcast`: id del podcast
     * `email`: email del usuario
@@ -248,7 +259,8 @@ Devuelve la lista de canciones compartidas a un usuario
     * "False"
 ***
 **Saber si una cancion es favorito**
-`/is_fav`
+`/is_fav`  
+Devuelve true si la canción esta en la lista de favoritos de un usuario
 * Entrada:
     * `cancion`: id de la cancion
     * `email`: email del usuario
@@ -258,7 +270,9 @@ Devuelve la lista de canciones compartidas a un usuario
     * "False"
 ***
 **Buscar**  
-`/search`
+`/search`  
+Busca las canciones, álbumes y artistas cuyo nombre esta relacionado con la cadena a buscar  
+Adicionalmente, devuelve las canciones cuyo artista o álbum estan relacionados
 * Entrada:
     * `nombre`: nombre o parte del nombre de lo que sea
 * Salida:
@@ -268,7 +282,8 @@ Devuelve la lista de canciones compartidas a un usuario
       }]
 ***
 **Buscar_en_lista** 
-`/search_in_list`
+`/search_in_list`  
+Búsqueda dentro de una lista de reproducción
 * Entrada:
     * `nombre` : nombre o parte del nombre de lo que sea
     * `lista` : id de la lista(Numero)
@@ -278,21 +293,25 @@ Devuelve la lista de canciones compartidas a un usuario
     * "Error"
 ***
 **Buscar_lista**  
-`/search_list`
+`/search_list`  
+Busca una lista de reproducción entre las listas de un usuario
 * Entrada:
     * `lista` : nombre o parte del nombre de la lista
+    * `email`: usuario en el que buscar
 * Salida:
 [ {“ID”:, “Nombre” : x, Descripción”: , ”Imagen”: }, Id2{}, …]
 ***
 **Filtrar categorias**
-`/filter_category`
+`/filter_category`  
+Devuevlve una lista con las canciones que pertenecen a alguna de las categorías proporcionadas
 * Entrada:
     * `categorías`: [ “Rock”, “Pop”, etc ]: lista de categorías a filtrar
 * Salida:
     * [ {“ID”:, “Nombre” : x, “Artistas”:[], ”Album”: ,”URL”:, “Imagen” }, Id2{}, …]
 ***
 **Filtrar categorias en lista**  
-`/filter_category_in_list`
+`/filter_category_in_list`  
+Devuevlve una lista con las canciones de una lista que pertenecen a alguna de las categorías proporcionadas
 * Entrada:  
     * `categorias` : [ “Rock”, “Pop”, etc ]: lista de categorías a filtrar
     * `lista`: id de  la lista donde filtrar
@@ -302,7 +321,8 @@ Devuelve la lista de canciones compartidas a un usuario
     * "Error"
 ***
 **Registro**  
-`/register`
+`/register`  
+Registra a un usuario en la aplicación
 * Entrada:
     * `email`
     * `nombre`
@@ -316,13 +336,15 @@ Devuelve la lista de canciones compartidas a un usuario
     * “Success” : todo bien, todo correcto y yo que me alegro
 ***
 **Confirmar usuario**
-'/confirm_email/<token>'
+'/confirm_email/<token>'  
+Confirma un usuario mediante el token que se envía por correo electronico
 * Salida:
     * "Ya estaba confirmado"
     * "Confirmación de <email del usuario> exitosa"
 ***
 **Eliminar Usuarios**  
-`/delete_user`
+`/delete_user`  
+Elimina un usuario de la aplicación
 * Entrada:
     * `email`
     * `password` : pasármela cifrada
@@ -333,7 +355,8 @@ Devuelve la lista de canciones compartidas a un usuario
     * “Success” : todo bien, todo correcto y yo que me alegro
 ***
 **Inicio Sesión**  
-`/sign_in`
+`/sign_in`  
+Inicio de sesion
 * Entrada:
     * `email`
     * `password` : pasármela cifrada
@@ -345,7 +368,8 @@ Devuelve la lista de canciones compartidas a un usuario
     * "Sin confirmar": no se ha confirmado el usuario
 ***
 **Información de Usuario**
-`/info_usuario`
+`/info_usuario`  
+Devuelve la información de un usuario
 * Entrada:
     * `email`
 * Salida:
@@ -354,7 +378,8 @@ Devuelve la lista de canciones compartidas a un usuario
     * "No existe usuario"
 ***
 **Modificar**
-`/modify`
+`/modify`  
+Permite modificar los datos de un usuario excepto el correo
 * Entrada:
 El email y la contraseña son obligatorio, los otros campos solo enviar si modificados
     * `email`
@@ -370,7 +395,8 @@ El email y la contraseña son obligatorio, los otros campos solo enviar si modif
     * "Contraseña incorrecta"
 ***
 **Buscar Usuarios**
-`/search_users`
+`/search_users`  
+Busca a un usuario registrado en la aplicación
 * Entrada:
     * `nombre`
 * Salida:
@@ -378,7 +404,8 @@ El email y la contraseña son obligatorio, los otros campos solo enviar si modif
     * "Error"
 ***
 **Suscribir a artista**
-`/suscription`
+`/suscription`  
+Suscribe a un usuario a un artista
 * Entrada:
     * `email`: email del usuario
     * `artista`: nombre del artista
@@ -389,7 +416,8 @@ El email y la contraseña son obligatorio, los otros campos solo enviar si modif
     * "Error"
 ***
 **Dessuscribirse de un artista**
-`/unsuscribe`
+`/unsuscribe`  
+Eliminar la suscripción de un usuario a un artista
 * Entrada:
     * `email`: email del usuario
     * `artista`: nombre del artista
@@ -400,7 +428,8 @@ El email y la contraseña son obligatorio, los otros campos solo enviar si modif
     * "Error"
 ***
 **Solucitud de amistad**
-`/solicitud_amistad`
+`/solicitud_amistad`  
+Realiza una solicitud de amistad del emisor al receptor
 * Entrada:
     * `emisor`: email del usuario emisor
     * `receptor`: email del usuario receptor
@@ -413,7 +442,8 @@ El email y la contraseña son obligatorio, los otros campos solo enviar si modif
     * "Error"
 ***
 **Responder_peticion**
-`/responder_peticion`
+`/responder_peticion`  
+Acepta o rechaza una petición de amistad
 * Entrada:
     * `peticion`: id de la peticion
     * `respuesta`: "Acepto", o lo que sea, mejor "Rechazo"
@@ -422,7 +452,8 @@ El email y la contraseña son obligatorio, los otros campos solo enviar si modif
     * "Error"
 ***
 **Eliminar amigo**
-`/delete_friend`
+`/delete_friend`  
+Elimina un amigo de un usuario
 * Entrada:
     * `email`: email del usuario
     * `amigo`: email del amigo a eliminar
@@ -433,7 +464,8 @@ El email y la contraseña son obligatorio, los otros campos solo enviar si modif
     * "Error"
 ***
 **Establecer cancion como ultima escuchada por un usuario**
-`/set_last_song`
+`/set_last_song`  
+Establece la cancion especificada como la ultima en ser escuchada para que aparezca al volver a abrir la aplicación
 * Entrada:
    * `email`: email del usuario
    * `cancion`: id de la cancion
@@ -444,7 +476,8 @@ El email y la contraseña son obligatorio, los otros campos solo enviar si modif
    * "No existe usuario"
 ***
 **Obtener la información de la ultima cancin de un usuario**
-`/get_last_song`
+`/get_last_song`  
+Devuelve la ultima canción escuchada
 * Entrada
    * `email`: email del usuario
 * Salida:
@@ -453,7 +486,8 @@ El email y la contraseña son obligatorio, los otros campos solo enviar si modif
    * "No existe usuario"
 ***
 **Establecer el token de un usuario**
-`/set_token`
+`/set_token`  
+Establece el token para las notificaciones de android
 * Entrada
    * `email`: email del usuario
    * `token`: token a escribir
@@ -463,7 +497,8 @@ El email y la contraseña son obligatorio, los otros campos solo enviar si modif
    * "No existe usuario"
 ***
 **Obtener el token de un usuario**
-`/get_token`
+`/get_token`  
+Devuelve el token para las notificaciones de un usuario
 * Entrada
    * `email`: email del usuario
 * Salida:
@@ -472,7 +507,8 @@ El email y la contraseña son obligatorio, los otros campos solo enviar si modif
    * "No existe usuario"
 ***
 **Compartir cancion**
-`/share_song`
+`/share_song`  
+Comparte una cancion a un usuario
 * Entrada
     * `cancion`: id de la cancion a compartir
     * `emisor`: emisor de la cancion
@@ -484,7 +520,8 @@ El email y la contraseña son obligatorio, los otros campos solo enviar si modif
     * "Success"
 ***
 **Compartir lista**
-`/share_list`
+`/share_list`  
+Comparte una lista de reproducción a un usuario
 * Entrada
     * `lista`: id de la lista a compartir
     * `emisor`: emisor de la cancion
@@ -496,7 +533,8 @@ El email y la contraseña son obligatorio, los otros campos solo enviar si modif
     * "Success"
 ***
 **Dejar de compartir cancion**
-`/unshare_song`
+`/unshare_song`  
+Elimina la compartición de una cancion
 * Entrada
     * `song`: id de la cancion_compartida, no id de cancion
 * Salida
@@ -505,7 +543,8 @@ El email y la contraseña son obligatorio, los otros campos solo enviar si modif
     * "Success"
 ***
 **Dejar de compartir lista**
-`/unshare_list`
+`/unshare_list`  
+Elimina la compartición de una lista de reproducción
 * Entrada
     * `lista`: id de la lista_compartida, no id de lista de reproduccion
 * Salida
