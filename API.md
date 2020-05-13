@@ -81,6 +81,42 @@
     * “Error”
     * "No existe usuario"
 
+**listar_listas_compartidas**  
+`/list_listas_compartidas`
+* Entrada: 
+    * `email`: email del usuario cuya información se muestra
+* Salida:
+    * [{"ID": , "Emisor": (info_usuario), "Receptor": (info_usuario), "Lista": (list_lists_data)}, {…}]
+    * “Error”
+    * "No existe usuario"
+
+**listar_listas_compartidas_conmigo**  
+`/list_listas_compartidas_conmigo`
+* Entrada: 
+    * `email`: email del usuario cuya información se muestra
+* Salida:
+    * [{"ID": , "Emisor": (info_usuario), "Receptor": (info_usuario), "Lista": (list_lists_data : sin canciones)}, {…}]
+    * “Error”
+    * "No existe usuario"
+
+**listar_canciones_compartidas**  
+`/list_canciones_compartidas`
+* Entrada: 
+    * `email`: email del usuario cuya información se muestra
+* Salida:
+    * [{"ID": , "Emisor": (info_usuario), "Receptor": (info_usuario), "Cancion": (list_song_data)}, {…}]
+    * “Error”
+    * "No existe usuario"
+
+**listar_canciones_compartidas_conmigo**  
+`/list_canciones_compartidas_conmigo`
+* Entrada: 
+    * `email`: email del usuario cuya información se muestra
+* Salida:
+    * [{"ID": , "Emisor": (info_usuario), "Receptor": (info_usuario), "Cancion": (list_song_data)}, {…}]
+    * “Error”
+    * "No existe usuario"
+
 **listar datos de una lista**  
 `/list_lists_data`
 * Entrada:
@@ -211,7 +247,10 @@
 * Entrada:
     * `nombre`: nombre o parte del nombre de lo que sea
 * Salida:
-    * [ {“ID”:, “Nombre” : x, “Artistas”:[], ”Album”: ,”URL”:, “Imagen” }, Id2{}, …]
+    * [ {"Canciones": [{“ID”:, “Nombre” : x, “Artistas”:[], ”Album”: ,”URL”:, “Imagen” }, {} ...], 
+         "Albums": (list_albums)
+         "Artistas": (list_artists)
+      }]
 
 **Buscar_en_lista** 
 `/search_in_list`
