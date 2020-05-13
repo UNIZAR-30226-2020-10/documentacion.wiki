@@ -2,8 +2,6 @@
 ***
 **URL**: https://psoftware.herokuapp.com/  
 ***
-[[Hola|adios]]
-***
 **listar_canciones**
 `/list`
 * Entrada:  None
