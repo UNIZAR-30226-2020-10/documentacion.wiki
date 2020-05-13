@@ -1,4 +1,8 @@
+
+***
 **URL**: https://psoftware.herokuapp.com/  
+***
+[[Hola|adios]]
 ***
 **listar_canciones**
 `/list`
@@ -15,7 +19,7 @@
     * [ {“ID”:, “Nombre” : x, "Descripcion”: , ”Imagen”: }, {}, …]
     * “Error”
 ***
-**listar_albums**  
+**[listar_albums]**  
 `/list_albums`
 * Entrada: None
 * Salida:
