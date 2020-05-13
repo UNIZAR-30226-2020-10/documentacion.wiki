@@ -455,3 +455,45 @@ El email y la contraseña son obligatorio, los otros campos solo enviar si modif
    * Token, string de hasta 200 chars
    * "Error"
    * "No existe usuario"
+***
+**Compartir cancion**
+`/share_song`
+* Entrada
+    * `cancion`: id de la cancion a compartir
+    * `emisor`: emisor de la cancion
+    * `receptor`: receptor de la cancion
+* Salida
+    * "Mismo usuario": no se puede enviar cosas a sí mismo
+    * "Elemento ya compartido con ese usuario": ya se ha compartido antes
+    * "Error"
+    * "Success"
+***
+**Compartir lista**
+`/share_list`
+* Entrada
+    * `lista`: id de la lista a compartir
+    * `emisor`: emisor de la cancion
+    * `receptor`: receptor de la cancion
+* Salida
+    * "Mismo usuario": no se puede enviar cosas a sí mismo
+    * "Elemento ya compartido con ese usuario": ya se ha compartido antes
+    * "Error"
+    * "Success"
+***
+**Dejar de compartir cancion**
+`/unshare_song`
+* Entrada
+    * `song`: id de la cancion_compartida, no id de cancion
+* Salida
+    * "No existe": no existe la compartición a eliminar
+    * "Error"
+    * "Success"
+***
+**Dejar de compartir lista**
+`/unshare_list`
+* Entrada
+    * `lista`: id de la lista_compartida, no id de lista de reproduccion
+* Salida
+    * "No existe": no existe la compartición a eliminar
+    * "Error"
+    * "Success"
