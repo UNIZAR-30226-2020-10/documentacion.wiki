@@ -537,7 +537,7 @@ Comparte una lista de reproducción a un usuario
 `/unshare_song`  
 Elimina la compartición de una cancion
 * Entrada
-    * `song`: id de la cancion_compartida, no id de cancion
+    * `cancion`: id de la cancion_compartida, no id de cancion
 * Salida
     * "No existe": no existe la compartición a eliminar
     * "Error"
@@ -554,7 +554,18 @@ Elimina la compartición de una lista de reproducción
     * "Success"
 ***
 **Quitar la notificación de un elemento compartido**
-`/unshare_list`  
+`/unnotify_list`  
+Pone a false el flag de mostrar notificación de un elemento compartido
+* Entrada
+    * `elemento`: id del elemento
+* Salida
+    * "No existe": no existe la compartición a eliminar
+    * "Error"
+    * "Success"
+
+***
+**Quitar la notificación de un elemento compartido**
+`/unnotify_song`  
 Pone a false el flag de mostrar notificación de un elemento compartido
 * Entrada
     * `elemento`: id del elemento
