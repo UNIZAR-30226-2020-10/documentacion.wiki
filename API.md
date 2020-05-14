@@ -440,6 +440,7 @@ Realiza una solicitud de amistad del emisor al receptor
     * "Mismo usuario"
     * "Ya hay una solicitud pendiente"
     * "Error"
+    * "Ya son amigos"
 ***
 **Responder_peticion**
 `/responder_peticion`  
