@@ -98,7 +98,7 @@ Devuelve una lista con las listas de reproducción compartidas por un usuario
 * Entrada: 
     * `email`: email del usuario cuya información se muestra
 * Salida:
-    * [{"ID": , "Emisor": (info_usuario), "Receptor": (info_usuario), "Lista": (list_lists_data)}, {…}]
+    * [{"ID": , "Emisor": (info_usuario), "Receptor": (info_usuario), "Lista": (list_lists_data), "Notificacion": }, {…}]
     * “Error”
     * "No existe usuario"
 ***
@@ -108,7 +108,7 @@ Devuelve una lista con las listas compartidas a un usuario
 * Entrada: 
     * `email`: email del usuario cuya información se muestra
 * Salida:
-    * [{"ID": , "Emisor": (info_usuario), "Receptor": (info_usuario), "Lista": (list_lists_data : sin canciones)}, {…}]
+    * [{"ID": , "Emisor": (info_usuario), "Receptor": (info_usuario), "Lista": (list_lists_data : sin canciones), "Notificacion": }, {…}]
     * “Error”
     * "No existe usuario"
 ***
@@ -118,7 +118,7 @@ Devuelve una lista con las canciones compartidas por un usuario
 * Entrada: 
     * `email`: email del usuario cuya información se muestra
 * Salida:
-    * [{"ID": , "Emisor": (info_usuario), "Receptor": (info_usuario), "Cancion": (list_song_data)}, {…}]
+    * [{"ID": , "Emisor": (info_usuario), "Receptor": (info_usuario), "Cancion": (list_song_data), "Notificacion": }, {…}]
     * “Error”
     * "No existe usuario"
 ***
@@ -128,7 +128,7 @@ Devuelve la lista de canciones compartidas a un usuario
 * Entrada: 
     * `email`: email del usuario cuya información se muestra
 * Salida:
-    * [{"ID": , "Emisor": (info_usuario), "Receptor": (info_usuario), "Cancion": (list_song_data)}, {…}]
+    * [{"ID": , "Emisor": (info_usuario), "Receptor": (info_usuario), "Cancion": (list_song_data), "Notificacion": }, {…}]
     * “Error”
     * "No existe usuario"
 ***
