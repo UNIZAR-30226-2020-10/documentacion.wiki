@@ -198,7 +198,7 @@ Añade una canción a una lista de reproducción
     * "Ya existe": la cancion ya esta en la lista de reproduccion
     * “Success”
 ***
-**Eliminar canción de lista de reproducción**
+**Eliminar canción de lista de reproducción**  
 `/delete_from_list`  
 Borra una canción de una lista de reproducción
 * Entrada:*
@@ -212,7 +212,7 @@ Borra una canción de una lista de reproducción
     * “Error” : error al hacer el commit
     * “Success”
 ***
-**Reordenar Listas**
+**Reordenar Listas**  
 `/reorder`  
 Permite recolocar una canción en otra posición dentro de una lista de reproducción
 * Entrada:
@@ -223,7 +223,7 @@ Permite recolocar una canción en otra posición dentro de una lista de reproduc
     * "Error": error en la base de datos
     * "Success" : todo bien
 ***
-**Añadir podcast a favoritos**
+**Añadir podcast a favoritos**  
 `/podcast_fav`  
 Añade un podcast a la lista de podcast favoritos de un usuario
 * Entrada:
@@ -235,7 +235,7 @@ Añade un podcast a la lista de podcast favoritos de un usuario
     * "Success"
     * "No existe": no existe la lista
 ***
-**Eliminar podcast de favoritos**
+**Eliminar podcast de favoritos**  
 `/delete_podcast_fav`  
 Elimina un podcast de favoritos de un usuario
 * Entrada:
@@ -247,7 +247,7 @@ Elimina un podcast de favoritos de un usuario
     * "No existe el podcast"
     * "No existe la lista": no existe la lista
 ***
-**Saber si un podcast es favorito**
+**Saber si un podcast es favorito**  
 `/podcast_is_fav`  
 Devuelve true si el podcast esta en la lista de favoritos de un usuario
 * Entrada:
@@ -258,7 +258,7 @@ Devuelve true si el podcast esta en la lista de favoritos de un usuario
     * "True"
     * "False"
 ***
-**Saber si una cancion es favorito**
+**Saber si una cancion es favorito**  
 `/is_fav`  
 Devuelve true si la canción esta en la lista de favoritos de un usuario
 * Entrada:
@@ -281,7 +281,7 @@ Adicionalmente, devuelve las canciones cuyo artista o álbum estan relacionados
          "Artistas": (list_artists)
       }]
 ***
-**Buscar_en_lista** 
+**Buscar_en_lista**  
 `/search_in_list`  
 Búsqueda dentro de una lista de reproducción
 * Entrada:
@@ -301,7 +301,7 @@ Busca una lista de reproducción entre las listas de un usuario
 * Salida:
 [ {“ID”:, “Nombre” : x, Descripción”: , ”Imagen”: }, Id2{}, …]
 ***
-**Filtrar categorias**
+**Filtrar categorias**  
 `/filter_category`  
 Devuevlve una lista con las canciones que pertenecen a alguna de las categorías proporcionadas
 * Entrada:
@@ -335,7 +335,7 @@ Registra a un usuario en la aplicación
     * “Fecha incorrecta”: formato de fecha no válido
     * “Success” : todo bien, todo correcto y yo que me alegro
 ***
-**Confirmar usuario**
+**Confirmar usuario**  
 '/confirm_email/<token>'  
 Confirma un usuario mediante el token que se envía por correo electronico
 * Salida:
@@ -367,7 +367,7 @@ Inicio de sesion
     * “Success” : todo bien, todo correcto y yo que me alegro
     * "Sin confirmar": no se ha confirmado el usuario
 ***
-**Información de Usuario**
+**Información de Usuario**  
 `/info_usuario`  
 Devuelve la información de un usuario
 * Entrada:
@@ -377,7 +377,7 @@ Devuelve la información de un usuario
     * "Error"
     * "No existe usuario"
 ***
-**Modificar**
+**Modificar**  
 `/modify`  
 Permite modificar los datos de un usuario excepto el correo
 * Entrada:
@@ -394,7 +394,7 @@ El email y la contraseña son obligatorio, los otros campos solo enviar si modif
     * "No existe usuario"
     * "Contraseña incorrecta"
 ***
-**Buscar Usuarios**
+**Buscar Usuarios**  
 `/search_users`  
 Busca a un usuario registrado en la aplicación
 * Entrada:
@@ -403,7 +403,7 @@ Busca a un usuario registrado en la aplicación
     * [{"Nombre": nombre, "Imagen": url_imagen, "Email": email, "Fecha": fecha, "Pais": pais, "Token", token},  {...}]
     * "Error"
 ***
-**Suscribir a artista**
+**Suscribir a artista**  
 `/suscription`  
 Suscribe a un usuario a un artista
 * Entrada:
@@ -415,7 +415,7 @@ Suscribe a un usuario a un artista
     * "No existe artista"
     * "Error"
 ***
-**Dessuscribirse de un artista**
+**Dessuscribirse de un artista**  
 `/unsuscribe`  
 Eliminar la suscripción de un usuario a un artista
 * Entrada:
@@ -427,7 +427,7 @@ Eliminar la suscripción de un usuario a un artista
     * "No existe artista"
     * "Error"
 ***
-**Solucitud de amistad**
+**Solucitud de amistad**  
 `/solicitud_amistad`  
 Realiza una solicitud de amistad del emisor al receptor
 * Entrada:
@@ -442,7 +442,7 @@ Realiza una solicitud de amistad del emisor al receptor
     * "Error"
     * "Ya son amigos"
 ***
-**Responder_peticion**
+**Responder_peticion**  
 `/responder_peticion`  
 Acepta o rechaza una petición de amistad
 * Entrada:
@@ -452,7 +452,7 @@ Acepta o rechaza una petición de amistad
     * "Success"
     * "Error"
 ***
-**Eliminar amigo**
+**Eliminar amigo**  
 `/delete_friend`  
 Elimina un amigo de un usuario
 * Entrada:
@@ -464,7 +464,7 @@ Elimina un amigo de un usuario
     * "No existe amigo"
     * "Error"
 ***
-**Establecer cancion como ultima escuchada por un usuario**
+**Establecer cancion como ultima escuchada por un usuario**  
 `/set_last_song`  
 Establece la cancion especificada como la ultima en ser escuchada para que aparezca al volver a abrir la aplicación
 * Entrada:
@@ -486,7 +486,7 @@ Devuelve la ultima canción escuchada
    * "Error"
    * "No existe usuario"
 ***
-**Establecer el token de un usuario**
+**Establecer el token de un usuario**  
 `/set_token`  
 Establece el token para las notificaciones de android
 * Entrada
@@ -497,7 +497,7 @@ Establece el token para las notificaciones de android
    * "Error"
    * "No existe usuario"
 ***
-**Obtener el token de un usuario**
+**Obtener el token de un usuario**  
 `/get_token`  
 Devuelve el token para las notificaciones de un usuario
 * Entrada
@@ -507,7 +507,7 @@ Devuelve el token para las notificaciones de un usuario
    * "Error"
    * "No existe usuario"
 ***
-**Compartir cancion**
+**Compartir cancion**  
 `/share_song`  
 Comparte una cancion a un usuario
 * Entrada
@@ -520,7 +520,7 @@ Comparte una cancion a un usuario
     * "Error"
     * "Success"
 ***
-**Compartir lista**
+**Compartir lista**  
 `/share_list`  
 Comparte una lista de reproducción a un usuario
 * Entrada
@@ -533,7 +533,7 @@ Comparte una lista de reproducción a un usuario
     * "Error"
     * "Success"
 ***
-**Dejar de compartir cancion**
+**Dejar de compartir cancion**  
 `/unshare_song`  
 Elimina la compartición de una cancion
 * Entrada
@@ -543,7 +543,7 @@ Elimina la compartición de una cancion
     * "Error"
     * "Success"
 ***
-**Dejar de compartir lista**
+**Dejar de compartir lista**  
 `/unshare_list`  
 Elimina la compartición de una lista de reproducción
 * Entrada
@@ -553,7 +553,7 @@ Elimina la compartición de una lista de reproducción
     * "Error"
     * "Success"
 ***
-**Quitar la notificación de un elemento compartido**
+**Quitar la notificación de un elemento compartido**  
 `/unnotify_list`  
 Pone a false el flag de mostrar notificación de un elemento compartido
 * Entrada
@@ -564,7 +564,7 @@ Pone a false el flag de mostrar notificación de un elemento compartido
     * "Success"
 
 ***
-**Quitar la notificación de un elemento compartido**
+**Quitar la notificación de un elemento compartido**  
 `/unnotify_song`  
 Pone a false el flag de mostrar notificación de un elemento compartido
 * Entrada
