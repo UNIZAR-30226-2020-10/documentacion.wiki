@@ -573,3 +573,15 @@ Pone a false el flag de mostrar notificación de un elemento compartido
     * "No existe": no existe la compartición a eliminar
     * "Error"
     * "Success"
+***
+**Añadir lista compartida a propias**  
+`/add_list`  
+Añade una copia de una lista de reproducción ajena a la lista de listas de reproducción de un usuario
+* Entrada
+    * `lista`: id de la lista a copiar
+    * `email`: email del usuario que recibe la lista
+* Salida
+    * "No existe usuario"
+    * "No existe lista"
+    * "Success"
+    * "Error"
