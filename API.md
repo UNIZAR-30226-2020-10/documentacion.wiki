@@ -585,3 +585,12 @@ Añade una copia de una lista de reproducción ajena a la lista de listas de rep
     * "No existe lista"
     * "Success"
     * "Error"
+***
+**Subir imágenes a amazon**  
+`/sign_s3`  
+Da permiso para subir una imagen a GitHub
+* Entrada
+    * `file_type`: tipo de archivo
+    * `file_name`: nombre de archivo
+* Salida
+    * {"data": datos, "url": url de amazon}
