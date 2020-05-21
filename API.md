@@ -132,6 +132,16 @@ Devuelve la lista de canciones compartidas a un usuario
     * “Error”
     * "No existe usuario"
 ***
+**listar podcast compartidos**  
+`list_podcast_compartidos`  
+Muestra los podcast compartidos con el usuario
+* Entrada:
+    * `email`: email del usuario cuya información se muestra
+* Salida:
+    * [{"ID": , "Emisor": (info_usuario), "Receptor": (info_usuario), "Podcast": id_serie_podcast, "Notificacion": }, {…}]
+    * “Error”
+    * "No existe usuario"
+***
 **listar datos de una lista**  
 `/list_lists_data`  
 Devuelve un diccionario con los datos de una lista de reproduccion
@@ -525,6 +535,19 @@ Comparte una cancion a un usuario
 Comparte una lista de reproducción a un usuario
 * Entrada
     * `lista`: id de la lista a compartir
+    * `emisor`: emisor de la cancion
+    * `receptor`: receptor de la cancion
+* Salida
+    * "Mismo usuario": no se puede enviar cosas a sí mismo
+    * "Elemento ya compartido con ese usuario": ya se ha compartido antes
+    * "Error"
+    * "Success"
+***
+**Compartir podcast**  
+`/share_podcast`  
+Comparte un podcast a un usuario
+* Entrada
+    * `podcast`: id de la lista a compartir
     * `emisor`: emisor de la cancion
     * `receptor`: receptor de la cancion
 * Salida
