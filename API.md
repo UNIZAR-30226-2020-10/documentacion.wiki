@@ -481,6 +481,7 @@ Establece la cancion especificada como la ultima en ser escuchada para que apare
    * `email`: email del usuario
    * `cancion`: id de la cancion
    * `segundo`: segundo de la cancion en que se dejo de escuchar
+   * `lista`: id de la ultima lista
 * Salida:
    * "Success"
    * "Error"
@@ -492,7 +493,7 @@ Devuelve la ultima canción escuchada
 * Entrada
    * `email`: email del usuario
 * Salida:
-   * {"Cancion": (`/list`) or null, "Segundo": entero or null} Valores null si todavía no hay ultima cancion
+   * {"Cancion": (`/list`) or null, "Segundo": entero or null, "Lista": id entero or null} Valores null si todavía no hay ultima cancion
    * "Error"
    * "No existe usuario"
 ***
