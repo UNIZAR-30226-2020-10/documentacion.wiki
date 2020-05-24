@@ -408,7 +408,7 @@ El email y la contraseña son obligatorio, los otros campos solo enviar si modif
     * `fecha` -> MM(- | /)DD(- | /)AAAA
     * `nombre`
     * `pais`
-    * `imagen`
+    * `imagen` : id de la imagen
 * Salida:
     * "Success"
     * "Error"
