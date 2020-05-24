@@ -586,7 +586,8 @@ Elimina la compartición de una lista de reproducción
     * "No existe": no existe la compartición a eliminar
     * "Error"
     * "Success"
-**Dejar de compartir lista**  
+***
+**Dejar de compartir podcast**  
 `/unshare_podcast`  
 Elimina la compartición de una lista de reproducción
 * Entrada
