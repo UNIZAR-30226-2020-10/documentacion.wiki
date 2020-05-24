@@ -142,6 +142,16 @@ Muestra los podcast compartidos con el usuario
     * “Error”
     * "No existe usuario"
 ***
+**listar fotos de perfil**  
+`list_image`  
+Muestra los podcast compartidos con el usuario
+* Entrada:
+    * None
+* Salida:
+    * [{"ID": x,"Nombre":"x","Url":"x"}, {…}]
+    * “Error”
+    * "No existe usuario"
+***
 **listar datos de una lista**  
 `/list_lists_data`  
 Devuelve un diccionario con los datos de una lista de reproduccion
@@ -576,6 +586,15 @@ Elimina la compartición de una lista de reproducción
     * "No existe": no existe la compartición a eliminar
     * "Error"
     * "Success"
+**Dejar de compartir lista**  
+`/unshare_podcast`  
+Elimina la compartición de una lista de reproducción
+* Entrada
+    * `lista`: id del podcast
+* Salida
+    * "No existe": no existe la compartición a eliminar
+    * "Error"
+    * "Success"
 ***
 **Quitar la notificación de un elemento compartido**  
 `/unnotify_list`  
@@ -586,10 +605,19 @@ Pone a false el flag de mostrar notificación de un elemento compartido
     * "No existe": no existe la compartición a eliminar
     * "Error"
     * "Success"
-
 ***
 **Quitar la notificación de un elemento compartido**  
 `/unnotify_song`  
+Pone a false el flag de mostrar notificación de un elemento compartido
+* Entrada
+    * `elemento`: id del elemento
+* Salida
+    * "No existe": no existe la compartición a eliminar
+    * "Error"
+    * "Success"
+***
+**Quitar la notificación de un elemento compartido**  
+`/unnotify_podcast`  
 Pone a false el flag de mostrar notificación de un elemento compartido
 * Entrada
     * `elemento`: id del elemento
