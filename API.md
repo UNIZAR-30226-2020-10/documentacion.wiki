@@ -591,7 +591,7 @@ Elimina la compartición de una lista de reproducción
 `/unshare_podcast`  
 Elimina la compartición de una lista de reproducción
 * Entrada
-    * `podcast`: id del podcast
+    * `podcast`: id del podcast_compartido
 * Salida
     * "No existe": no existe la compartición a eliminar
     * "Error"
